@@ -1,0 +1,34 @@
+{
+    "companies": [
+        {
+            "name": "Akamai Technologies",
+            "ticker": "AKAM",
+            "reason": "Announced a multi-year cloud services agreement worth up to $11.6 billion with Anthropic in 2026."
+        },
+        {
+            "name": "NetEase, Inc.",
+            "ticker": "NTES",
+            "reason": "Trending in technology and gaming news in 2026 due to its strong financial performance."
+        },
+        {
+            "name": "ABB Ltd.",
+            "ticker": "ABBN",
+            "reason": "Receiving industry attention in 2026 for advanced industrial automation and its planned robotics unit spin-off."
+        },
+        {
+            "name": "IonQ",
+            "ticker": "IONQ",
+            "reason": "Successfully tested the industry's first real-time end-to-end error decoder and raised its 2026 revenue outlook to $450M-460M."
+        },
+        {
+            "name": "Cloudflare",
+            "ticker": "NET",
+            "reason": "Introduced AI crawling controls while its Q1 revenue tracks at approximately $639.8 million, up roughly 34% year-over-year."
+        },
+        {
+            "name": "SK Hynix",
+            "ticker": "000660.KS",
+            "reason": "Showcased next-generation 16-layer HBM4 memory modules and maintained leadership in High Bandwidth Memory in 2026."
+        }
+    ]
+}
