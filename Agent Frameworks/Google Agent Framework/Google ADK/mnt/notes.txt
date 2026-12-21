@@ -1,0 +1,1 @@
+Welcome to the agent workspace. Here we learn about artificial intelligence, language models, and agent frameworks. Translating text accurately is an important capability.
