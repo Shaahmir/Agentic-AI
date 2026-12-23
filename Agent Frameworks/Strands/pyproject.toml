@@ -1,0 +1,11 @@
+[project]
+name = "strands"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "dotenv>=0.9.9",
+    "rich>=15.0.0",
+    "strands-agents[gemini]>=1.61.1",
+]
