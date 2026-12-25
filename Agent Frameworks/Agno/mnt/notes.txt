@@ -1,0 +1,1 @@
+Welcome to our project! This is a simple note-taking application designed to help users organize their daily tasks and important thoughts. You can add notes, edit them, and review them whenever needed. Please make sure to backup your data regularly.
